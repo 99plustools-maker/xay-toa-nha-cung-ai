@@ -1,0 +1,22 @@
+{
+  "loi": [
+    {
+      "ban": "1.39",
+      "ngay": "2026-12-29",
+      "ghi_chu": "Bản đầu tiên. Nhận nhà với một Giám đốc, nói một câu là có tầng mới, mỗi tầng có một trưởng phòng, kèm thư viện 16 kỹ năng dùng chung.",
+      "dung_luong": 22003768,
+      "file": "loi-1.39.zip",
+      "sha256": "2d6eba458da84b75c3a8a563743b8322c5604cc33ad8e5a1f1915c8ab76d140f"
+    }
+  ],
+  "ban_cai": [
+    {
+      "ban": "1.39",
+      "ngay": "2026-12-29",
+      "ghi_chu": "Bản đầu tiên. Nhận nhà với một Giám đốc, nói một câu là có tầng mới, mỗi tầng có một trưởng phòng, kèm thư viện 16 kỹ năng dùng chung.",
+      "dung_luong": 23158784,
+      "file": "Xay-Toa-Nha-Cung-AI.exe",
+      "sha256": "af33805dab3f44e188f66e2ef6d5a71882a3754efb5bff3460ef103b32a5e333"
+    }
+  ]
+}

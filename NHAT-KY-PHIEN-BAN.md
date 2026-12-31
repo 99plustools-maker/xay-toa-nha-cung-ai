@@ -1,5 +1,9 @@
 # Nhật ký phiên bản
 
+## Bản 1.57 (31/12/2026)
+
+Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.
+
 ## Bản 1.56 (31/12/2026)
 
 Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.

@@ -1,22 +1,22 @@
 {
   "loi": [
     {
-      "ban": "1.56",
+      "ban": "1.57",
       "ngay": "2026-12-31",
-      "ghi_chu": "Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.",
-      "dung_luong": 22163698,
-      "file": "loi-1.56.zip",
-      "sha256": "1c0b59e12b598c4814f867625e174635b719b77ca1a5bf56a31adbb9a4a5f00f"
+      "ghi_chu": "Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.",
+      "dung_luong": 22169291,
+      "file": "loi-1.57.zip",
+      "sha256": "8469cacda74e196c42a8ebef49e2f0a51605b639d82982df2e7d014ce771b973"
     }
   ],
   "ban_cai": [
     {
-      "ban": "1.56",
+      "ban": "1.57",
       "ngay": "2026-12-31",
-      "ghi_chu": "Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.",
-      "dung_luong": 66512896,
+      "ghi_chu": "Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.",
+      "dung_luong": 66518528,
       "file": "Xay-Toa-Nha-Cung-AI.exe",
-      "sha256": "58b27a4bfb3fa03e4f549a192e12696a88133b34990180fc3315557961c14974"
+      "sha256": "610f291fdfa9354137437385cc4a3347b8a1f8ef3433e99804bd59fa07c34534"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Nhật ký phiên bản
 
+## Bản 1.56 (31/12/2026)
+
+Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.
+
 ## Bản 1.39 (29/12/2026)
 
 Bản đầu tiên. Nhận nhà với một Giám đốc, nói một câu là có tầng mới, mỗi tầng có một trưởng phòng, kèm thư viện 16 kỹ năng dùng chung.

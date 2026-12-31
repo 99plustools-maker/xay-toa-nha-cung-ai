@@ -6,7 +6,7 @@ Miễn phí. Chạy trên máy của bạn, bằng gói Claude của bạn.
 
 ## Tải về
 
-**[Tải bộ cài cho Windows](https://github.com/99plustools-maker/xay-toa-nha-cung-ai/releases/latest/download/Xay-Toa-Nha-Cung-AI.exe)** (bản 1.39, 29/12/2026, khoảng 22 MB)
+**[Tải bộ cài cho Windows](https://github.com/99plustools-maker/xay-toa-nha-cung-ai/releases/latest/download/Xay-Toa-Nha-Cung-AI.exe)** (bản 1.56, 31/12/2026, khoảng 63 MB)
 
 Link này luôn là bản mới nhất.
 

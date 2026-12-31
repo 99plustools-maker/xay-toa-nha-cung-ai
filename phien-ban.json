@@ -1,22 +1,22 @@
 {
   "loi": [
     {
-      "ban": "1.39",
-      "ngay": "2026-12-29",
-      "ghi_chu": "Bản đầu tiên. Nhận nhà với một Giám đốc, nói một câu là có tầng mới, mỗi tầng có một trưởng phòng, kèm thư viện 16 kỹ năng dùng chung.",
-      "dung_luong": 22003768,
-      "file": "loi-1.39.zip",
-      "sha256": "2d6eba458da84b75c3a8a563743b8322c5604cc33ad8e5a1f1915c8ab76d140f"
+      "ban": "1.56",
+      "ngay": "2026-12-31",
+      "ghi_chu": "Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.",
+      "dung_luong": 22163698,
+      "file": "loi-1.56.zip",
+      "sha256": "1c0b59e12b598c4814f867625e174635b719b77ca1a5bf56a31adbb9a4a5f00f"
     }
   ],
   "ban_cai": [
     {
-      "ban": "1.39",
-      "ngay": "2026-12-29",
-      "ghi_chu": "Bản đầu tiên. Nhận nhà với một Giám đốc, nói một câu là có tầng mới, mỗi tầng có một trưởng phòng, kèm thư viện 16 kỹ năng dùng chung.",
-      "dung_luong": 23158784,
+      "ban": "1.56",
+      "ngay": "2026-12-31",
+      "ghi_chu": "Màu nhấn của giao diện nay đổi được bằng lớp giao diện riêng của từng Tòa nhà; trang Tòa nhà cũng nạp lớp riêng đó. Tòa nhà chưa có lớp riêng thì giữ nguyên màu cũ. Hộp thư khách chỉ còn Hội thoại; cài trực và quản lý kênh làm ở Kết nối, ngăn Phiếu kênh. Thanh bên bỏ mục Tầng và phòng; Hội thoại hiện rõ từng tài khoản dưới Zalo, Facebook, WhatsApp. Bộ cài mới mang sẵn Node.js, không phải tự cài.",
+      "dung_luong": 66512896,
       "file": "Xay-Toa-Nha-Cung-AI.exe",
-      "sha256": "af33805dab3f44e188f66e2ef6d5a71882a3754efb5bff3460ef103b32a5e333"
+      "sha256": "58b27a4bfb3fa03e4f549a192e12696a88133b34990180fc3315557961c14974"
     }
   ]
 }

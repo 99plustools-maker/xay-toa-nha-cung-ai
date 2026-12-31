@@ -1,22 +1,22 @@
 {
   "loi": [
     {
-      "ban": "1.57",
+      "ban": "1.57.1",
       "ngay": "2026-12-31",
-      "ghi_chu": "Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.",
-      "dung_luong": 22169291,
-      "file": "loi-1.57.zip",
-      "sha256": "8469cacda74e196c42a8ebef49e2f0a51605b639d82982df2e7d014ce771b973"
+      "ghi_chu": "Nhóm chat được gửi nay chọn riêng cho từng kỹ sư ở từng kênh (nút Chọn nhóm, có ô tìm). Lập phiếu trực từ thẻ kênh thì vào thẳng phần cài đặt, kênh đã điền sẵn. Danh sách thành viên nhóm có ô tìm tên. Trang Kết nối không còn mục Canh tin. Nút, thẻ và ô nhập trong các trang có khung rõ và bóng nhẹ.",
+      "dung_luong": 22169416,
+      "file": "loi-1.57.1.zip",
+      "sha256": "16195adcb468c8d7bd15995b269da2a5205d5fd6bf9ecfee1401e2739a4448d4"
     }
   ],
   "ban_cai": [
     {
-      "ban": "1.57",
+      "ban": "1.57.1",
       "ngay": "2026-12-31",
-      "ghi_chu": "Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.",
-      "dung_luong": 66518528,
+      "ghi_chu": "Nhóm chat được gửi nay chọn riêng cho từng kỹ sư ở từng kênh (nút Chọn nhóm, có ô tìm). Lập phiếu trực từ thẻ kênh thì vào thẳng phần cài đặt, kênh đã điền sẵn. Danh sách thành viên nhóm có ô tìm tên. Trang Kết nối không còn mục Canh tin. Nút, thẻ và ô nhập trong các trang có khung rõ và bóng nhẹ.",
+      "dung_luong": 66519040,
       "file": "Xay-Toa-Nha-Cung-AI.exe",
-      "sha256": "610f291fdfa9354137437385cc4a3347b8a1f8ef3433e99804bd59fa07c34534"
+      "sha256": "d7a1192061fe71991f5c9970a293ac4a2fd0585efd35ed4fc92d10a3c266eea8"
     }
   ]
 }

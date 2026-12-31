@@ -1,5 +1,9 @@
 # Nhật ký phiên bản
 
+## Bản 1.57.1 (31/12/2026)
+
+Nhóm chat được gửi nay chọn riêng cho từng kỹ sư ở từng kênh (nút Chọn nhóm, có ô tìm). Lập phiếu trực từ thẻ kênh thì vào thẳng phần cài đặt, kênh đã điền sẵn. Danh sách thành viên nhóm có ô tìm tên. Trang Kết nối không còn mục Canh tin. Nút, thẻ và ô nhập trong các trang có khung rõ và bóng nhẹ.
+
 ## Bản 1.57 (31/12/2026)
 
 Nút, thẻ và ô nhập trong các trang nay có khung rõ và bóng nhẹ bên dưới, dễ nhìn hơn. Màu sắc và thanh bên giữ nguyên. Bạn đã tự chỉnh giao diện riêng thì phần chỉnh của bạn vẫn được ưu tiên.
